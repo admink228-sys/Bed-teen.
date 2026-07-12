@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BED Teen</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div id="particles"></div>
+
+<nav class="navbar">
+  <div class="logo">🚀 BED Teen</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#mentor">AI Coach</a></li>
+    <li><a href="#tracker">Progress</a></li>
+    <li><a href="#">Login</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>🚀 BED Teen</h1>
+  <p>Better Every Day</p>
+</header>
+
+<section class="hero">
+  <h1>BED Teen 🚀</h1>
+  <h2>Building Better Teens For A Better Society</h2>
+  <p>AI-powered personal growth companion for confidence, communication, study habits and self-improvement.</p>
+  <a href="#mentor" class="start-btn">Start Your Journey</a>
+</section>
+
+<div class="stats">
+  <div class="stat"><h2>5</h2><p>Growth Tools</p></div>
+  <div class="stat"><h2>∞</h2><p>Daily Improvements</p></div>
+  <div class="stat"><h2>24/7</h2><p>AI Support</p></div>
+</div>
+
+<section id="growth" class="growth">
+<h2>🚀 Personal Growth Plan</h2>
+<input id="goalInput" placeholder="Enter your biggest challenge">
+<button id="generatePlan">Generate Plan</button>
+<div id="planOutput"></div>
+</section>
+
+<section id="tracker" class="tracker">
+<h2>🔥 Progress Tracker</h2>
+<div class="tracker-card">
+<h3 id="streakCount">Current Streak: 0 Days</h3>
+<button id="completeDay">Complete Today</button>
+<div id="history"></div>
+</div>
+<h3>🏆 Achievements</h3>
+<div class="badge">🔥 First Streak</div>
+<div class="badge">🚀 Growth Explorer</div>
+</section>
+
+<section id="challenge" class="challenge">
+<h2>🎯 Daily Challenge</h2>
+<div class="challenge-card">
+<h3 id="dailyChallenge">Click the button to get today's challenge.</h3>
+<button id="challengeBtn">Give Me A Challenge 😈</button>
+</div>
+</section>
+
+<section id="journal" class="journal">
+<h2>📓 Reflection Journal</h2>
+<textarea id="journalText" placeholder="How was your day today?"></textarea>
+<br>
+<button id="saveJournal">Save Entry</button>
+<div id="journalStatus"></div>
+</section>
+
+<section id="mentor" class="mentor">
+<h2>🤖 BED AI Mentor</h2>
+<div class="mood-box">
+<h3>How are you feeling today?</h3>
+<button class="mood">😞 Low</button>
+<button class="mood">😐 Normal</button>
+<button class="mood">🔥 Motivated</button>
+<button class="mood">😰 Stressed</button>
+</div>
+
+<div class="chat-container">
+<div class="bot-message">Hey 👋<br>I'm BED AI.<br>What's your age?</div>
+<input type="number" id="ageInput" placeholder="Enter your age">
+<button id="nextAge">Continue</button>
+<div id="chatArea">
+<div class="bot-message">Hello 👋<br>Tell me what's bothering you today.</div>
+</div>
+</div>
+</section>
+
+<section id="features" class="features">
+<a href="mentor.html" class="card"><i class="fas fa-robot"></i><h3>AI Mentor</h3></a>
+<a href="#growth" class="card"><i class="fas fa-rocket"></i><h3>Growth Plan</h3></a>
+<a href="#tracker" class="card"><i class="fas fa-fire"></i><h3>Streak Tracker</h3></a>
+<a href="#challenge" class="card"><i class="fas fa-bullseye"></i><h3>Daily Challenge</h3></a>
+<a href="#journal" class="card"><i class="fas fa-book"></i><h3>Reflection Journal</h3></a>
+</section>
+
+<section class="missions">
+<h2>😈 Courage Missions</h2>
+<div class="mission-card">
+<h3 id="missionText">Talk to one new person today.</h3>
+<button id="newMission">New Mission</button>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
