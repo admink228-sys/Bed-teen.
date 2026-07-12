@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html>
 
 <head>
@@ -22,7 +21,7 @@
 
 <li>
 <a href="index.html">
-Home
+🏠 Home
 </a>
 </li>
 
@@ -30,11 +29,65 @@ Home
 
 </nav>
 
-<h1 style="text-align:center;">
+<h1 style="text-align:center; margin-top:30px;">
 🤖 BED AI Mentor
 </h1>
 
+<section class="mentor">
 
+<div class="mood-box">
+
+<h3>How are you feeling today?</h3>
+
+<button class="mood">😞 Low</button>
+<button class="mood">😐 Normal</button>
+<button class="mood">🔥 Motivated</button>
+<button class="mood">😰 Stressed</button>
+
+</div>
+
+<div class="chat-container">
+
+<div class="bot-message">
+
+Hey 👋
+
+<br><br>
+
+I'm BED AI.
+
+<br><br>
+
+What's your age?
+
+</div>
+
+<input
+type="number"
+id="ageInput"
+placeholder="Enter your age">
+
+<button id="nextAge">
+Continue
+</button>
+
+<div id="chatArea">
+
+<div class="bot-message">
+
+Hello 👋
+
+<br><br>
+
+Tell me what's bothering you today.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
 
 <script src="script.js"></script>
 
