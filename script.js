@@ -369,6 +369,365 @@ if (generatePlanBtn) {
 
     }
 
+    else if(
+goal.includes("lonely") ||
+goal.includes("loneliness")
+){
+
+plan=`
+
+📅 Today's Mission
+Start one conversation.
+
+🎯 Weekly Goal
+Connect with one new person.
+
+🚀 Habit
+Reach out instead of isolating yourself.
+
+`;
+
+}
+
+else if(
+goal.includes("anger") ||
+goal.includes("angry")
+){
+
+plan=`
+
+📅 Today's Mission
+Pause 10 seconds before reacting.
+
+🎯 Weekly Goal
+Avoid one unnecessary argument.
+
+🚀 Habit
+Respond instead of reacting.
+
+`;
+
+}
+
+else if(
+goal.includes("bullied") ||
+goal.includes("bully")
+){
+
+plan=`
+
+📅 Today's Mission
+Talk to a trusted person.
+
+🎯 Weekly Goal
+Build one supportive friendship.
+
+🚀 Habit
+Other people's words don't define you.
+
+`;
+
+}
+
+else if(
+goal.includes("breakup") ||
+goal.includes("heartbroken")
+){
+
+plan=`
+
+📅 Today's Mission
+Do one thing for yourself today.
+
+🎯 Weekly Goal
+Spend time on hobbies and friends.
+
+🚀 Habit
+Healing takes time. Keep moving forward.
+
+`;
+
+}
+
+else if(
+goal.includes("anxiety") ||
+goal.includes("stress")
+){
+
+plan=`
+
+📅 Today's Mission
+Write down your biggest worry.
+
+🎯 Weekly Goal
+Challenge one fear every day.
+
+🚀 Habit
+Focus on what you can control.
+
+`;
+
+}
+
+else if(
+goal.includes("gym") ||
+goal.includes("fitness") ||
+goal.includes("exercise")
+){
+
+plan=`
+
+📅 Today's Mission
+Exercise for 15 minutes.
+
+🎯 Weekly Goal
+Work out 4 times this week.
+
+🚀 Habit
+Consistency beats intensity.
+
+`;
+
+}
+
+else if(
+goal.includes("sleep") ||
+goal.includes("insomnia")
+){
+
+plan=`
+
+📅 Today's Mission
+Sleep before 11 PM.
+
+🎯 Weekly Goal
+Get 8 hours of sleep every night.
+
+🚀 Habit
+Avoid screens before bed.
+
+`;
+
+}
+
+else if(
+goal.includes("phone") ||
+goal.includes("mobile") ||
+goal.includes("addiction")
+){
+
+plan=`
+
+📅 Today's Mission
+Stay away from your phone for 30 minutes.
+
+🎯 Weekly Goal
+Reduce screen time by 1 hour daily.
+
+🚀 Habit
+Keep your phone away while studying.
+
+`;
+
+}
+
+else if(
+goal.includes("lazy") ||
+goal.includes("procrastination")
+){
+
+plan=`
+
+📅 Today's Mission
+Work for 10 minutes without stopping.
+
+🎯 Weekly Goal
+Finish one task before scrolling.
+
+🚀 Habit
+Start immediately instead of waiting.
+
+`;
+
+}
+
+else if(
+goal.includes("doubt") ||
+goal.includes("self doubt")
+){
+
+plan=`
+
+📅 Today's Mission
+Write down one thing you did well.
+
+🎯 Weekly Goal
+Track small wins daily.
+
+🚀 Habit
+Judge yourself by effort, not perfection.
+
+`;
+
+}
+
+else if(
+goal.includes("fear") ||
+goal.includes("scared")
+){
+
+plan=`
+
+📅 Today's Mission
+Do one thing that feels slightly uncomfortable.
+
+🎯 Weekly Goal
+Face one fear each day.
+
+🚀 Habit
+Courage grows through action.
+
+`;
+
+}
+
+else if(
+goal.includes("motivation")
+){
+
+plan=`
+
+📅 Today's Mission
+Work for 10 minutes even if you don't feel like it.
+
+🎯 Weekly Goal
+Show up every day.
+
+🚀 Habit
+Discipline lasts longer than motivation.
+
+`;
+
+}
+
+else if(
+goal.includes("discipline")
+){
+
+plan=`
+
+📅 Today's Mission
+Complete one planned task.
+
+🎯 Weekly Goal
+Follow a simple routine.
+
+🚀 Habit
+Keep promises to yourself.
+
+`;
+
+}
+
+else if(
+goal.includes("career") ||
+goal.includes("future")
+){
+
+plan=`
+
+📅 Today's Mission
+Learn one new skill today.
+
+🎯 Weekly Goal
+Research one career path.
+
+🚀 Habit
+Focus on growth, not predictions.
+
+`;
+
+}
+
+else if(
+goal.includes("failure") ||
+goal.includes("fail")
+){
+
+plan=`
+
+📅 Today's Mission
+Write down one lesson from a mistake.
+
+🎯 Weekly Goal
+Try again instead of quitting.
+
+🚀 Habit
+Treat failure as feedback.
+
+`;
+
+}
+
+else if(
+goal.includes("comparison") ||
+goal.includes("compare")
+){
+
+plan=`
+
+📅 Today's Mission
+Avoid comparing yourself for one day.
+
+🎯 Weekly Goal
+Track your own progress.
+
+🚀 Habit
+Compete with yesterday's version of yourself.
+
+`;
+
+}
+
+else if(
+goal.includes("family")
+){
+
+plan=`
+
+📅 Today's Mission
+Have one calm conversation.
+
+🎯 Weekly Goal
+Focus on understanding before reacting.
+
+🚀 Habit
+Build communication step by step.
+
+`;
+
+}
+
+else if(
+goal.includes("rejection") ||
+goal.includes("rejected")
+){
+
+plan=`
+
+📅 Today's Mission
+Try again at something you avoided.
+
+🎯 Weekly Goal
+Take one social risk.
+
+🚀 Habit
+Rejection is information, not identity.
+
+`;
+
+}
+
     else if (goal.includes("public")) {
 
       plan = `
